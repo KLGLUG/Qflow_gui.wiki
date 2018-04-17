@@ -1,0 +1,1 @@
+There is a large scope of advancements in the tool development. We have to incorporate this tool in the existing operating systems. And we have to verify all the existing Verilog codes whether they are working efficiently with the built user interface of Qflow.  There is a much more scope of interlinking the each inner dependencies of Qflow.
