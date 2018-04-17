@@ -28,4 +28,4 @@ Qt is a cross-stage application system that is utilized to create application pr
 
 PyQt is a Python connect from the Qt multiplatform GUI toolbox, executed as a Python module. PyQt is a free programming created by the British firm Riverbank Computing. It is accessible in wording like Qt forms before 4.5; this implies an assortment of licenses that incorporate the GNU General Public License (GPL) and business permit, yet not the GNU Reduced General Public License (LGPL). PyQt is perfect with Microsoft Windows, and also with a few
 kinds of Unix, including Linux and macOS.
-It can additionally 
+It can additionally has set of GUI feature
